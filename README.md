@@ -22,17 +22,17 @@ Atualmente, atuo com dados na Vale e participo de pesquisa aplicada em inteligê
 | Projeto | Solução e destaques técnicos | Acesso |
 | :--- | :--- | :--- |
 | **Mentor de Dados** | Assistente de carreira com RAG, LangGraph, Gemini, ChromaDB, guardrails e FastAPI. Hit@5 de **1,00** reportado na avaliação do projeto após ajustes na recuperação; 101 testes e deploy na AWS. | [Código](https://github.com/GustavoSousa777/mentor-de-dados) · [Demo](https://mentor-de-dados.duckdns.org/) |
-| **Empório da Música** | Agente de atendimento com Gemini, 11 ferramentas via function calling, RAG híbrido (BM25 + embeddings), SQLite, avaliação de ferramentas, fallback de modelos e encaminhamento humano. Deploy no Azure. | [Código](https://github.com/GustavoSousa777/emporio-musica-ai-agent) · [Demo](https://emporio-frontend.niceocean-f7122f5d.brazilsouth.azurecontainerapps.io/) |
+| **Empório da Música** | Agente de atendimento com Gemini, 11 ferramentas via function calling, RAG híbrido (BM25 + embeddings), SQLite, avaliação de ferramentas, fallback de modelos e encaminhamento humano. Deploy no Azure. | [Código](https://github.com/GustavoSousa777/emporio-musica-ai-agent) |
 
 ### Data Science & Machine Learning
 
 | Projeto | Solução e destaques técnicos | Acesso |
 | :--- | :--- | :--- |
-| **Telco Customer Churn** | Classificação de risco de cancelamento com XGBoost, Optuna, MLflow e FastAPI. **Recall de 79,9% e ROC-AUC de 0,848** no conjunto de teste. Deploy no Azure Container Apps. | [Código](https://github.com/GustavoSousa777/Telco-Customer-Churn) · [Demo](https://telco-churn-api.niceocean-f7122f5d.brazilsouth.azurecontainerapps.io/ui/) · [Modelo](https://huggingface.co/GustavoSousa/telco-churn-xgboost) |
+| **Telco Customer Churn** | Classificação de risco de cancelamento com XGBoost, Optuna, MLflow e FastAPI. **Recall de 79,9% e ROC-AUC de 0,848** no conjunto de teste. Deploy no Azure Container Apps. | [Código](https://github.com/GustavoSousa777/Telco-Customer-Churn) · [Modelo](https://huggingface.co/GustavoSousa/telco-churn-xgboost) |
 | **M5 Forecasting** | Previsão de demanda de 30.490 séries de vendas com horizonte de 28 dias. Comparação entre baselines, ETS, SARIMA e LightGBM, com **redução de 17,7% no WRMSSE** frente ao melhor baseline no holdout do projeto. | [Código](https://github.com/GustavoSousa777/case_forecasting_m5) |
 | **Classificação de lesões de pele** | Projeto acadêmico de visão computacional com HAM10000, PyTorch, ResNet18 e MLP. Transfer learning, tratamento do desbalanceamento e avaliação de classificação binária. | [Código](https://github.com/GustavoSousa777/Deteccao_cancer_de_pele) |
 
-> Os resultados referem-se às avaliações de cada projeto. As demonstrações em nuvem podem ficar indisponíveis devido a custos ou limites de API; os repositórios contêm documentação e instruções para execução.
+> Os resultados referem-se às avaliações de cada projeto. Os repositórios contêm documentação e instruções para execução.
 
 ## Stack tecnológica
 
